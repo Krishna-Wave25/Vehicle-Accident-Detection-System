@@ -1,0 +1,22 @@
+PASS normal movement
+PASS isolated spike rejected
+PASS sustained impact / gap filter
+PASS cancellation
+PASS 10 second timeout / alert
+PASS duplicate alert suppressed
+PASS manual re-arm
+PASS invalid sample rejected
+PASS timer rollover
+PASS firmware setup / sensor / OLED monitor
+PASS impact drives buzzer and countdown
+PASS debounced cancellation prevents SMS
+PASS fresh synthetic GPS fix included in mock SMS
+PASS mock modem acceptance / buzzer off
+PASS latched state prevents repeated SMS
+PASS button re-arms firmware
+PASS stale GPS fallback
+PASS mock modem prompt error handled
+PASS mock modem submission error handled
+PASS mock modem timeout bounded / latch
+PASS event log ten-slot ring / read path
+PASS sensor fault and recovery

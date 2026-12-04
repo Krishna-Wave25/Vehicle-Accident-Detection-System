@@ -1,0 +1,7 @@
+*.elf
+*.bin
+*.o
+*.exe
+__pycache__/
+.pio/
+build/
